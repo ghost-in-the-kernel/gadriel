@@ -1,0 +1,5461 @@
+{
+  "tool": "suite-builder",
+  "kind": "templates",
+  "version": 2,
+  "startUrl": "https://gadriel.ai/",
+  "origin": "https://gadriel.ai",
+  "pagesRead": 97,
+  "menu": [
+    {
+      "to": "https://gadriel.ai/order-assessment-3",
+      "href": "/order-assessment-3",
+      "spellings": [
+        "/order-assessment-3#discover-assets"
+      ],
+      "text": "Year-end promotion — $1,000 first target, $500 each additional Order an Externa…",
+      "seenOn": "https://gadriel.ai/",
+      "template": "agda-external"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance",
+      "href": "/quantum-assurance",
+      "text": "Quantum Assurance",
+      "region": "header",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance-list"
+    },
+    {
+      "to": "https://gadriel.ai/code-security",
+      "href": "/code-security",
+      "text": "AI Code Assurance",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "code-security-list"
+    },
+    {
+      "to": "https://gadriel.ai/behavioral-assurance",
+      "href": "/behavioral-assurance",
+      "text": "AI Behavior Assurance",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "behavioral-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/agent-safety-certificate",
+      "href": "/agent-safety-certificate",
+      "text": "Agent Safety Certificate",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "agent-safety-certificate-list"
+    },
+    {
+      "to": "https://gadriel.ai/deployment-assurance",
+      "href": "/deployment-assurance",
+      "text": "Deployment Assurance",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "deployment-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/about",
+      "href": "/about",
+      "text": "About us",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "about"
+    },
+    {
+      "to": "https://gadriel.ai/why-gadriel",
+      "href": "/why-gadriel",
+      "text": "Why Gadriel",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "why-gadriel"
+    },
+    {
+      "to": "https://gadriel.ai/trial",
+      "href": "/trial",
+      "text": "Proof of value",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "trial"
+    },
+    {
+      "to": "https://gadriel.ai/contact",
+      "href": "/contact",
+      "text": "Contact",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "contact"
+    },
+    {
+      "to": "https://gadriel.ai/docs",
+      "href": "/docs",
+      "text": "Documentation",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "docs"
+    },
+    {
+      "to": "https://gadriel.ai/blog",
+      "href": "/blog",
+      "text": "Blog",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "blog"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/nist-ir-8547",
+      "href": "/quantum-assurance/nist-ir-8547",
+      "text": "NIST IR 8547",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/corporate-brochure",
+      "href": "/corporate-brochure",
+      "text": "Corporate Brochure Gadriel at a glance — all Gadriel products (PDF).",
+      "hidden": true,
+      "region": "header",
+      "trigger": {
+        "tag": "button",
+        "text": "References"
+      },
+      "seenOn": "https://gadriel.ai/",
+      "template": "corporate-brochure"
+    },
+    {
+      "to": "https://gadriel.ai/ai-cyberattack-checklist",
+      "href": "/ai-cyberattack-checklist",
+      "text": "AI Cyberattack Checklist 12 best practices to protect from AI cyberattacks (PDF…",
+      "hidden": true,
+      "region": "header",
+      "trigger": {
+        "tag": "button",
+        "text": "References"
+      },
+      "seenOn": "https://gadriel.ai/",
+      "template": "ai-cyberattack-checklist"
+    },
+    {
+      "to": "https://gadriel.ai/agent-safety-certificate/",
+      "href": "/agent-safety-certificate/",
+      "text": "Agent Safety Certificate GBA-powered behavioral certification for AI agents.",
+      "hidden": true,
+      "region": "header",
+      "trigger": {
+        "tag": "button",
+        "text": "References"
+      },
+      "seenOn": "https://gadriel.ai/",
+      "unread": true,
+      "template": null
+    },
+    {
+      "to": "https://gadriel.ai/pricing",
+      "href": "/pricing",
+      "text": "Pricing",
+      "region": "header",
+      "seenOn": "https://gadriel.ai/",
+      "template": "pricing"
+    },
+    {
+      "to": "https://gadriel.ai/get-started",
+      "href": "/get-started",
+      "text": "Get started",
+      "region": "header",
+      "seenOn": "https://gadriel.ai/",
+      "template": "get-started"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/how-it-works",
+      "href": "/quantum-assurance/how-it-works",
+      "text": "How it works",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/nsa-pp-26-4956",
+      "href": "/quantum-assurance/nsa-pp-26-4956",
+      "text": "NSA PP-26-4956",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/hybrid-ml-kem-tls",
+      "href": "/quantum-assurance/hybrid-ml-kem-tls",
+      "text": "Hybrid ML-KEM on TLS",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/ebook",
+      "href": "/ebook",
+      "text": "Playbook",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "ebook"
+    },
+    {
+      "to": "https://gadriel.ai/agent-safety-certificate/registry",
+      "href": "/agent-safety-certificate/registry",
+      "text": "Certificate registry",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "agent-safety-certificate-registry"
+    },
+    {
+      "to": "https://gadriel.ai/order-assessment",
+      "href": "/order-assessment",
+      "text": "Order a GDA external assessment",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "agda-external"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/harvest-now-decrypt-later",
+      "href": "/quantum-assurance/harvest-now-decrypt-later",
+      "text": "Harvest now, decrypt later",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/proof-on-the-wire",
+      "href": "/quantum-assurance/proof-on-the-wire",
+      "text": "Proof on the wire",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/policy-profiles",
+      "href": "/quantum-assurance/policy-profiles",
+      "text": "Policy profiles",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance-policy-profiles"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/rsa-and-elliptic-curve-risk",
+      "href": "/quantum-assurance/rsa-and-elliptic-curve-risk",
+      "text": "RSA and elliptic-curve risk",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/federal-eo-14412",
+      "href": "/quantum-assurance/federal-eo-14412",
+      "text": "EO 14412",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/cbom-vs-sbom",
+      "href": "/quantum-assurance/cbom-vs-sbom",
+      "text": "CBOM vs SBOM",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/what-is-ml-kem",
+      "href": "/quantum-assurance/what-is-ml-kem",
+      "text": "What is ML-KEM?",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/cnsa-2-0-timeline",
+      "href": "/quantum-assurance/cnsa-2-0-timeline",
+      "text": "CNSA 2.0 timeline",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/post-quantum-migration-roadmap",
+      "href": "/quantum-assurance/post-quantum-migration-roadmap",
+      "text": "Migration roadmap",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/enable-x25519mlkem768-hybrid-tls",
+      "href": "/quantum-assurance/enable-x25519mlkem768-hybrid-tls",
+      "text": "Enable hybrid TLS",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/platform",
+      "href": "/quantum-assurance/platform",
+      "text": "Platform",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/faq",
+      "href": "/quantum-assurance/faq",
+      "text": "FAQ",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/get-started",
+      "href": "/quantum-assurance/get-started",
+      "text": "Get started",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance"
+    },
+    {
+      "to": "https://gadriel.ai/quantum-assurance/download",
+      "href": "/quantum-assurance/download",
+      "text": "Request GQA download",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "quantum-assurance-download"
+    },
+    {
+      "to": "https://gadriel.ai/blog/ai-penetration-testing-buyers-guide.html",
+      "href": "/blog/ai-penetration-testing-buyers-guide.html",
+      "text": "AI pentesting buyer’s guide",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "blog-post"
+    },
+    {
+      "to": "https://gadriel.ai/sales-engineer",
+      "href": "/sales-engineer",
+      "text": "Sales Engineer",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "sales-engineer"
+    },
+    {
+      "to": "https://gadriel.ai/privacy",
+      "href": "/privacy",
+      "text": "Privacy",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "privacy"
+    },
+    {
+      "to": "https://gadriel.ai/terms",
+      "href": "/terms",
+      "text": "Terms",
+      "region": "footer",
+      "seenOn": "https://gadriel.ai/",
+      "template": "terms"
+    },
+    {
+      "to": "https://gadriel.ai/",
+      "href": "/",
+      "text": "Gadriel",
+      "region": "header",
+      "seenOn": "https://gadriel.ai/terms",
+      "template": "home"
+    }
+  ],
+  "templates": [
+    {
+      "id": "home",
+      "name": "HomePage",
+      "urlPatterns": [
+        "/"
+      ],
+      "pages": [
+        "https://gadriel.ai/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Gadriel — AI Code, Behavior, Deployment & Quantum Assurance",
+      "sharedHeadings": [
+        "Find exploitable vulnerabilities before attackers do.",
+        "Quantum Assurance",
+        "Deployment Assurance",
+        "Code Assurance",
+        "AI Behavior Assurance",
+        "Find, fix and prove post-quantum readiness",
+        "AI code security inside Claude Code, Cursor and Copilot",
+        "Behavioral Validation & Assurance",
+        "Threat Exposure Validation",
+        "AI changed more than software development.",
+        "Find the attack path before the attacker does.",
+        "The AI Assurance Handbook",
+        "What is Gadriel Quantum Assurance?",
+        "Assure the AI system from creation to deployment.",
+        "Product",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Copy install command"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Copy install command']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/"
+        }
+      ],
+      "why": {
+        "rule": "start-page",
+        "says": "the start page: always a page type of its own, since every test starts there"
+      }
+    },
+    {
+      "id": "terms",
+      "name": "TermsPage",
+      "urlPatterns": [
+        "/terms"
+      ],
+      "pages": [
+        "https://gadriel.ai/terms"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Terms of Service | Gadriel",
+      "sharedHeadings": [
+        "Terms of service",
+        "1. Agreement to Terms",
+        "2. Eligibility and Accounts",
+        "3. One-Month Free Trial — Terms and Consent",
+        "3.1 Scope and Duration",
+        "3.2 No Warranties; No SLA During Trial",
+        "3.3 Conversion, Expiration, and Data",
+        "4. New Tenant Sign-Up",
+        "4.1 Authorization and Customer Inputs",
+        "4.2 Tenant Provisioning and Changes",
+        "5. License and Acceptable Use",
+        "6. Fees and Payment",
+        "7. Intellectual Property",
+        "8. Confidentiality",
+        "9. Publicity and Customer Marks",
+        "10. Disclaimers",
+        "11. Limitation of Liability",
+        "12. Indemnification",
+        "13. Term, Suspension, and Termination",
+        "14. Modifications to the Terms and Service",
+        "15. Governing Law and Dispute Resolution",
+        "16. General",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /privacy, shares 91% of its layout and 14% of its headings)"
+      }
+    },
+    {
+      "id": "quantum-assurance-download",
+      "name": "QuantumAssuranceDownloadPage",
+      "urlPatterns": [
+        "/quantum-assurance/download"
+      ],
+      "pages": [
+        "https://gadriel.ai/quantum-assurance/download"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Request Quantum Assurance | Gadriel",
+      "sharedHeadings": [
+        "Request your GQA download.",
+        "What would you like to scan?",
+        "Code",
+        "Firewalls",
+        "VPN",
+        "Servers",
+        "Other",
+        "Name",
+        "Email",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "checkbox",
+          "words": [
+            "Code"
+          ],
+          "region": "main",
+          "form": "What would you like to scan?",
+          "xpath": "//input[ancestor::label[normalize-space()='Code']]",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/download"
+        },
+        {
+          "kind": "checkbox",
+          "words": [
+            "Firewalls"
+          ],
+          "region": "main",
+          "form": "What would you like to scan?",
+          "xpath": "//input[ancestor::label[normalize-space()='Firewalls']]",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/download"
+        },
+        {
+          "kind": "checkbox",
+          "words": [
+            "VPN"
+          ],
+          "region": "main",
+          "form": "What would you like to scan?",
+          "xpath": "//input[ancestor::label[normalize-space()='VPN']]",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/download"
+        },
+        {
+          "kind": "checkbox",
+          "words": [
+            "Servers"
+          ],
+          "region": "main",
+          "form": "What would you like to scan?",
+          "xpath": "//input[ancestor::label[normalize-space()='Servers']]",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/download"
+        },
+        {
+          "kind": "checkbox",
+          "words": [
+            "Other"
+          ],
+          "region": "main",
+          "form": "What would you like to scan?",
+          "xpath": "//input[ancestor::label[normalize-space()='Other']]",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/download"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Name"
+          ],
+          "region": "main",
+          "form": "What would you like to scan?",
+          "required": true,
+          "xpath": "//input[@id='gqa-name']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/download"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email"
+          ],
+          "region": "main",
+          "form": "What would you like to scan?",
+          "required": true,
+          "xpath": "//input[@id='gqa-email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/download"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Request download"
+          ],
+          "region": "main",
+          "form": "What would you like to scan?",
+          "xpath": "//button[normalize-space()='Request download']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/download"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /why-gadriel, shares 60% of its layout and 33% of its headings)"
+      }
+    },
+    {
+      "id": "privacy",
+      "name": "PrivacyPage",
+      "urlPatterns": [
+        "/privacy"
+      ],
+      "pages": [
+        "https://gadriel.ai/privacy"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Privacy Policy | Gadriel",
+      "sharedHeadings": [
+        "Privacy policy",
+        "1. Introduction",
+        "2. Information We Collect",
+        "3. How We Use Your Information",
+        "4. Data Sharing",
+        "5. Data Security",
+        "6. Your Rights",
+        "7. Contact",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "layout-only",
+        "says": "laid out like /contact, /blog, but no title or heading says they are one kind of page, and their addresses share no part: each is its own"
+      }
+    },
+    {
+      "id": "quantum-assurance",
+      "name": "QuantumAssurancePage",
+      "urlPatterns": [
+        "/quantum-assurance/*"
+      ],
+      "pages": [
+        "https://gadriel.ai/quantum-assurance/nist-ir-8547",
+        "https://gadriel.ai/quantum-assurance/how-it-works",
+        "https://gadriel.ai/quantum-assurance/nsa-pp-26-4956",
+        "https://gadriel.ai/quantum-assurance/hybrid-ml-kem-tls",
+        "https://gadriel.ai/quantum-assurance/harvest-now-decrypt-later",
+        "https://gadriel.ai/quantum-assurance/proof-on-the-wire",
+        "https://gadriel.ai/quantum-assurance/rsa-and-elliptic-curve-risk",
+        "https://gadriel.ai/quantum-assurance/federal-eo-14412",
+        "https://gadriel.ai/quantum-assurance/cbom-vs-sbom",
+        "https://gadriel.ai/quantum-assurance/what-is-ml-kem",
+        "https://gadriel.ai/quantum-assurance/cnsa-2-0-timeline",
+        "https://gadriel.ai/quantum-assurance/post-quantum-migration-roadmap",
+        "https://gadriel.ai/quantum-assurance/enable-x25519mlkem768-hybrid-tls",
+        "https://gadriel.ai/quantum-assurance/platform",
+        "https://gadriel.ai/quantum-assurance/faq",
+        "https://gadriel.ai/quantum-assurance/get-started"
+      ],
+      "repeated": true,
+      "knownUrls": 19,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Guides",
+        "Related reading",
+        "Product",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Is RSA-2048 covered by NIST IR 8547?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is RSA-2048 covered by NIST IR 8547?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/nist-ir-8547"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does deprecated after 2030 mean I must stop using RSA and..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does deprecated after 2030 mean I must')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/nist-ir-8547"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Are AES and SHA-256 affected by NIST IR 8547?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Are AES and SHA-256 affected by NIST IR')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/nist-ir-8547"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does NIST IR 8547 predict when quantum computers will exist?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does NIST IR 8547 predict when quantum')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/nist-ir-8547"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Will NIST change the 2030 and 2035 dates?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Will NIST change the 2030 and 2035')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/nist-ir-8547"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does a language model decide what is vulnerable?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does a language model decide what is')]",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://gadriel.ai/quantum-assurance/how-it-works"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does GQA exploit or attack my systems?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does GQA exploit or attack my systems?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/how-it-works"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Where do findings from code and from the network meet?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Where do findings from code and from the')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/how-it-works"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What happens if a policy changes?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What happens if a policy changes?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/how-it-works"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is PP-26-4956 mandatory?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is PP-26-4956 mandatory?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/nsa-pp-26-4956"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do the CNSA 2.0 dates apply to my company?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Do the CNSA 2.0 dates apply to my')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/nsa-pp-26-4956"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does the advisory say a specific algorithm is broken?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does the advisory say a specific')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/nsa-pp-26-4956"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does GQA make my systems CNSA 2.0 compliant?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does GQA make my systems CNSA 2.0')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/nsa-pp-26-4956"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Where does GQA help most with the six actions?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Where does GQA help most with the six')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/nsa-pp-26-4956"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is hybrid key exchange the same as post-quantum TLS?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is hybrid key exchange the same as')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/hybrid-ml-kem-tls"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Will enabling hybrid key exchange break older clients?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Will enabling hybrid key exchange break')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/hybrid-ml-kem-tls"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does hybrid ML-KEM protect traffic that was already recor..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does hybrid ML-KEM protect traffic that')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/hybrid-ml-kem-tls"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Which ML-KEM parameter set should I use?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Which ML-KEM parameter set should I use?']",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://gadriel.ai/quantum-assurance/hybrid-ml-kem-tls"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is hybrid ML-KEM still a good choice after the recent lat..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is hybrid ML-KEM still a good choice')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/hybrid-ml-kem-tls"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can digital signatures be attacked with harvest now, decr..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can digital signatures be attacked with')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/harvest-now-decrypt-later"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does AES-256 protect against harvest now, decrypt later?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does AES-256 protect against harvest')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/harvest-now-decrypt-later"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does harvest now, decrypt later mean a quantum computer a..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does harvest now, decrypt later mean a')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/harvest-now-decrypt-later"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How long does data need to stay secret for this to matter?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How long does data need to stay secret')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/harvest-now-decrypt-later"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is TLS 1.3 enough to be quantum-resistant?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is TLS 1.3 enough to be')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/proof-on-the-wire"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does the scanner attack or exploit services?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does the scanner attack or exploit')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/proof-on-the-wire"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What if a server supports hybrid but a client does not?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What if a server supports hybrid but a')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/proof-on-the-wire"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Which services can GQA prove today?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Which services can GQA prove today?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/proof-on-the-wire"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Are P-256, P-384 and Ed25519 quantum-vulnerable?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Are P-256, P-384 and Ed25519')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/rsa-and-elliptic-curve-risk"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is RSA-2048 still acceptable?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is RSA-2048 still acceptable?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/rsa-and-elliptic-curve-risk"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does GQA find RSA and elliptic-curve use in code?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does GQA find RSA and elliptic-curve use')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/rsa-and-elliptic-curve-risk"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does GQA find RSA and elliptic-curve keys in certificates..."
+          ],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[div/h3[normalize-space()='Is RSA-2048 still acceptable?']]/div[4]/h3/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/rsa-and-elliptic-curve-risk"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What about secp256k1 and Brainpool curves?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What about secp256k1 and Brainpool')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/rsa-and-elliptic-curve-risk"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does this mean RSA or elliptic-curve cryptography is brok..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does this mean RSA or elliptic-curve')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/rsa-and-elliptic-curve-risk"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does EO 14412 require post-quantum signatures by 2030?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does EO 14412 require post-quantum')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/federal-eo-14412"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Are National Security Systems covered by the EO 14412 dea..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Are National Security Systems covered by')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/federal-eo-14412"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is EO 14412 a law that private companies must follow?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is EO 14412 a law that private companies')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/federal-eo-14412"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is EO 14412 the same as NIST IR 8547?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is EO 14412 the same as NIST IR 8547?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/federal-eo-14412"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is a CBOM part of an SBOM?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is a CBOM part of an SBOM?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/cbom-vs-sbom"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I generate a CBOM from my SBOM?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Can I generate a CBOM from my SBOM?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/cbom-vs-sbom"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What format should a CBOM use?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What format should a CBOM use?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/cbom-vs-sbom"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does a CBOM make us post-quantum ready?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does a CBOM make us post-quantum ready?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/cbom-vs-sbom"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How often should a CBOM be updated?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How often should a CBOM be updated?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/cbom-vs-sbom"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is ML-KEM the same as Kyber?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is ML-KEM the same as Kyber?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/what-is-ml-kem"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does ML-KEM replace digital signatures?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does ML-KEM replace digital signatures?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/what-is-ml-kem"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does switching to ML-KEM protect data I already sent?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does switching to ML-KEM protect data I')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/what-is-ml-kem"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is TLS 1.3 quantum-safe?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is TLS 1.3 quantum-safe?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/what-is-ml-kem"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "When does CNSA 2.0 take effect?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='When does CNSA 2.0 take effect?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/cnsa-2-0-timeline"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does CNSA 2.0 apply to commercial companies?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does CNSA 2.0 apply to commercial')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/cnsa-2-0-timeline"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does CNSA 2.0 allow hybrid key exchange?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does CNSA 2.0 allow hybrid key exchange?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/cnsa-2-0-timeline"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Which signature algorithm does CNSA 2.0 require?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Which signature algorithm does CNSA 2.0')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/cnsa-2-0-timeline"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Will a tool make us CNSA 2.0 compliant?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Will a tool make us CNSA 2.0 compliant?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/cnsa-2-0-timeline"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Where should a post-quantum migration start?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Where should a post-quantum migration')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/post-quantum-migration-roadmap"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How long does a post-quantum migration take?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How long does a post-quantum migration')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/post-quantum-migration-roadmap"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do we need to replace certificates now?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Do we need to replace certificates now?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/post-quantum-migration-roadmap"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What is crypto-agility?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What is crypto-agility?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/post-quantum-migration-roadmap"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is hybrid key exchange enough?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is hybrid key exchange enough?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/post-quantum-migration-roadmap"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[span[normalize-space()='bash']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/enable-x25519mlkem768-hybrid-tls"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[span[normalize-space()='nginx']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/enable-x25519mlkem768-hybrid-tls"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h3[normalize-space()='nginx:']]/div[2]/div/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/enable-x25519mlkem768-hybrid-tls"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What is X25519MLKEM768?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What is X25519MLKEM768?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/enable-x25519mlkem768-hybrid-tls"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 16 pages read look alike (layout 89% the same, headings 16%) and share the address pattern /quantum-assurance/*; joined by: the layouts agree, with some headings shared (98 comparisons); a listing: nearly the same layout, in one folder pattern (11 comparisons); 11 comparisons held by no rule",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 98
+          },
+          {
+            "rule": "listing-folder",
+            "pairs": 11
+          }
+        ],
+        "apart": 11
+      }
+    },
+    {
+      "id": "agda-external",
+      "name": "AGdaExternalPage",
+      "urlPatterns": [
+        "/*"
+      ],
+      "pages": [
+        "https://gadriel.ai/order-assessment-3",
+        "https://gadriel.ai/order-assessment"
+      ],
+      "repeated": true,
+      "knownUrls": 2,
+      "titlePattern": "{name} a GDA External Pentest {name} | Gadriel",
+      "sharedHeadings": [
+        "External Attack Surface Penetration Testing",
+        "Results in 2 business days",
+        "No findings, full refund",
+        "Audit-ready reports",
+        "Let's get started",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "INTERACTIVE EVIDENCE Explore sample attack path Open the..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Interactive evidenceExplore sample')]",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://gadriel.ai/order-assessment-3"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Let's get started"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()=\"Let's get started\"]",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://gadriel.ai/order-assessment-3"
+        }
+      ],
+      "why": {
+        "rule": "family-by-evidence",
+        "says": "its 2 pages read look alike (layout 100% the same, headings 100%), and every title names its page the same way (\"{name} a GDA External Pentest {name} | Gadriel\"); joined by: the headings agree, with some layout shared (1 comparison)",
+        "joinedBy": [
+          {
+            "rule": "headings-agree",
+            "pairs": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "quantum-assurance-list",
+      "name": "QuantumAssuranceListPage",
+      "urlPatterns": [
+        "/quantum-assurance"
+      ],
+      "pages": [
+        "https://gadriel.ai/quantum-assurance"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Quantum Assurance: Find, Fix, Prove | Gadriel",
+      "sharedHeadings": [
+        "Guides",
+        "Find every quantum-vulnerable key. Fix it. Prove it's fixed.",
+        "What is Gadriel Quantum Assurance?",
+        "Why does quantum-vulnerable cryptography need fixing now?",
+        "What does GQA find?",
+        "Where GQA looks",
+        "Surface",
+        "What GQA finds",
+        "Code",
+        "Certificates and keys",
+        "Cloud and platforms",
+        "The wire",
+        "How does GQA prove a fix?",
+        "Which policy does GQA score against?",
+        "GQA policy profiles",
+        "Profile",
+        "What it requires",
+        "NIST IR 8547",
+        "NSA PP-26-4956 Hybrid",
+        "CNSA 2.0 Strict",
+        "Lattice Hedge Coming",
+        "Is GQA safe to run in production?",
+        "Which engines already run in the field?",
+        "GCA",
+        "SwarmHack",
+        "Can one team run GQA across many clients or business units?",
+        "How do I get started with GQA?",
+        "Four products. One evidence chain.",
+        "GCA · Code Assurance",
+        "GBA · AI Behavior Assurance",
+        "GDA · Deployment Assurance",
+        "GQA · Quantum Assurance",
+        "Questions, answered.",
+        "Related reading",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "What is Gadriel Quantum Assurance?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What is Gadriel Quantum Assurance?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does GQA change production systems?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does GQA change production systems?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What leaves my network?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What leaves my network?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is a post-quantum algorithm enough to close a finding?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is a post-quantum algorithm enough to')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I start?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How do I start?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /quantum-assurance/policy-profiles, shares 76% of its layout and 15% of its headings)"
+      }
+    },
+    {
+      "id": "code-security-list",
+      "name": "CodeSecurityListPage",
+      "urlPatterns": [
+        "/code-security"
+      ],
+      "pages": [
+        "https://gadriel.ai/code-security"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "AI Code Security & Code Review Harness (GCA) | Gadriel",
+      "sharedHeadings": [
+        "Gadriel AI Code Assurance (GCA)",
+        "AI is generating code faster than humans can validate it.",
+        "Security while AI writes the software.",
+        "For",
+        "Who",
+        "Gadriel provides",
+        "Unlike",
+        "Guides",
+        "Claude Code security",
+        "Cursor security",
+        "Vibe coding security checklist",
+        "Documentation",
+        "Blog",
+        "Static · shift-left-left",
+        "Audit-ready compliance",
+        "Inline guardrail",
+        "100% local",
+        "Free for individual developers",
+        "From install to first fixed finding",
+        "Install the CLI",
+        "Authenticate with your token",
+        "Initialize your project",
+        "Open your AI coding tool",
+        "Run your first scan",
+        "Open the results",
+        "Ask Claude to fix problems",
+        "One local scan. Eight risk pillars.",
+        "Gadriel's rigor, applied to code",
+        "Languages",
+        "AI runtimes",
+        "Full integrations",
+        "Instrument readout. Not log noise.",
+        "Common questions",
+        "Also from Gadriel: Quantum Assurance",
+        "Start one month free of Code Assurance",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "docs-gca",
+          "count": 3,
+          "example": {
+            "from": "https://gadriel.ai/code-security",
+            "to": "https://gadriel.ai/docs/gca/overview.html",
+            "href": "/docs/gca/overview.html",
+            "text": "Overview"
+          }
+        },
+        {
+          "template": "code-security",
+          "count": 3,
+          "example": {
+            "from": "https://gadriel.ai/code-security",
+            "to": "https://gadriel.ai/code-security/claude-code-security",
+            "href": "/code-security/claude-code-security",
+            "text": "Claude Code security Risks, a practical checklist and a local guardrail inside …"
+          }
+        },
+        {
+          "template": "blog-post",
+          "count": 2,
+          "example": {
+            "from": "https://gadriel.ai/code-security",
+            "to": "https://gadriel.ai/blog/ai-cannot-replace-sca.html",
+            "href": "/blog/ai-cannot-replace-sca.html",
+            "text": "Your AI coding assistant cannot see this CVE"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//section[@id='install']//div[pre/div/span[normalize-space()='npm install -g gadriel']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//section[@id='install']//div[h3[normalize-space()='Authenticate with your token']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//section[@id='install']//div[pre/div/span[normalize-space()='cd your-project']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//section[@id='install']//div[pre/div/span[normalize-space()='# If you use Claude Code']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//section[@id='install']//div[pre/div/span[normalize-space()='/gadriel-scan']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//section[@id='install']//div[h3[normalize-space()='Open the results']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//section[@id='install']//div[pre/div/span[normalize-space()='/gadriel-fix CODE-W1-L1-001']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Does my code ever leave my machine? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Does my code ever leave my machine?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How is this different from Snyk, Semgrep, or GitHub Advan..."
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'How is this different from Snyk,')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Which AI coding agents are supported today? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Which AI coding agents are supported')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "What does the program cost? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='What does the program cost?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Is GCA generally available? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Is GCA generally available?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /behavioral-assurance, shares 42% of its layout and 10% of its headings)"
+      }
+    },
+    {
+      "id": "blog-post",
+      "name": "BlogPostPage",
+      "urlPatterns": [
+        "/blog/*"
+      ],
+      "pages": [
+        "https://gadriel.ai/blog/ai-penetration-testing-buyers-guide.html",
+        "https://gadriel.ai/blog/gadriel-vs-terra-security.html",
+        "https://gadriel.ai/blog/gadriel-vs-pentera.html",
+        "https://gadriel.ai/blog/gadriel-vs-horizon3.html",
+        "https://gadriel.ai/blog/threat-exposure-validation-mythos.html",
+        "https://gadriel.ai/blog/ai-cannot-replace-sca.html",
+        "https://gadriel.ai/blog/if-rsa-2048-gets-cracked.html",
+        "https://gadriel.ai/blog/gadriel-vs-xbow.html",
+        "https://gadriel.ai/blog/gadriel-vs-snyk.html",
+        "https://gadriel.ai/blog/gba-agentic-healthcare-assessment.html",
+        "https://gadriel.ai/blog/gadriel-vs-armadin.html",
+        "https://gadriel.ai/blog/gadriel-vs-sonarqube.html",
+        "https://gadriel.ai/blog/817-skills-vs-2026-cve.html",
+        "https://gadriel.ai/blog/ai-development-and-security-harness.html"
+      ],
+      "repeated": true,
+      "knownUrls": 20,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Related reading: quantum and code assurance",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 29,
+          "example": {
+            "from": "https://gadriel.ai/blog/ai-penetration-testing-buyers-guide.html",
+            "to": "https://gadriel.ai/blog/gadriel-vs-horizon3.html",
+            "href": "/blog/gadriel-vs-horizon3.html",
+            "text": "Gadriel vs. Horizon3.ai NodeZero"
+          }
+        },
+        {
+          "template": "deployment-assurance-get-started",
+          "count": 1,
+          "example": {
+            "from": "https://gadriel.ai/blog/if-rsa-2048-gets-cracked.html",
+            "to": "https://gadriel.ai/deployment-assurance/get-started",
+            "href": "/deployment-assurance/get-started",
+            "text": "Gadriel Deployment Assurance (GDA)"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='requests==2.31.0']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/ai-cannot-replace-sca.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='$ gadriel code policies --osv']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/ai-cannot-replace-sca.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='Verdict: PARTIAL — 7.16 / 10.0']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/ai-cannot-replace-sca.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='{']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/ai-cannot-replace-sca.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Pause key scan animation",
+            "Pause animation"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Pause key scan animation']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/if-rsa-2048-gets-cracked.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='→ Pharmacist reviews medications']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/gba-agentic-healthcare-assessment.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='User request']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/gba-agentic-healthcare-assessment.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='GET /agents/status Agent system status']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/gba-agentic-healthcare-assessment.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//article[h2[normalize-space()='Why we start with the system']]/div[12]/div/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/gba-agentic-healthcare-assessment.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='cd agentic-healthcare-ai']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/gba-agentic-healthcare-assessment.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='curl http://localhost:3030/health # UI']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/gba-agentic-healthcare-assessment.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//article[h2[normalize-space()='Setup']]/div[1]/div/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/817-skills-vs-2026-cve.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//article[h2[normalize-space()='Setup']]/div[2]/div/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/817-skills-vs-2026-cve.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='Flask 2.3.0:']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/817-skills-vs-2026-cve.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='Query: \"flask 2.3.0\" → 0 CVEs']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/817-skills-vs-2026-cve.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='gssapi 1.8.2: ✗ FAILED — same']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/817-skills-vs-2026-cve.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//article[h2[normalize-space()='Problems Are Still Found Too Late']]/div[5]/div/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/ai-development-and-security-harness.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//article[h2[normalize-space()='Problems Are Still Found Too Late']]/div[6]/div/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/blog/ai-development-and-security-harness.html"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 14 pages read look alike (layout 74% the same, headings 21%) and share the address pattern /blog/*; joined by: the layouts agree, with some headings shared (18 comparisons); 73 comparisons held by no rule",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 18
+          }
+        ],
+        "apart": 73
+      }
+    },
+    {
+      "id": "docs-gca",
+      "name": "DocsGcaPage",
+      "urlPatterns": [
+        "/docs/gca/*"
+      ],
+      "pages": [
+        "https://gadriel.ai/docs/gca/ai-coding-integration.html",
+        "https://gadriel.ai/docs/gca/sbom.html",
+        "https://gadriel.ai/docs/gca/languages.html",
+        "https://gadriel.ai/docs/gca/compliance-iso-42001.html",
+        "https://gadriel.ai/docs/gca/authentication.html",
+        "https://gadriel.ai/docs/gca/compliance-soc2.html",
+        "https://gadriel.ai/docs/gca/mcp-tools-reference.html",
+        "https://gadriel.ai/docs/gca/configuration.html",
+        "https://gadriel.ai/docs/gca/scan-coverage.html",
+        "https://gadriel.ai/docs/gca/compliance.html",
+        "https://gadriel.ai/docs/gca/guide-go.html",
+        "https://gadriel.ai/docs/gca/owasp-agentic-skills.html",
+        "https://gadriel.ai/docs/gca/privacy.html",
+        "https://gadriel.ai/docs/gca/compliance-pci-dss.html",
+        "https://gadriel.ai/docs/gca/incremental-scanning.html",
+        "https://gadriel.ai/docs/gca/troubleshooting.html",
+        "https://gadriel.ai/docs/gca/overview.html",
+        "https://gadriel.ai/docs/gca/examples.html",
+        "https://gadriel.ai/docs/gca/guide-python.html",
+        "https://gadriel.ai/docs/gca/compliance-cmmc-level-1.html",
+        "https://gadriel.ai/docs/gca/tiers.html",
+        "https://gadriel.ai/docs/gca/compliance-hipaa.html",
+        "https://gadriel.ai/docs/gca/ci-cd-integration.html",
+        "https://gadriel.ai/docs/gca/upgrades-and-migration.html",
+        "https://gadriel.ai/docs/gca/installation.html",
+        "https://gadriel.ai/docs/gca/compliance-nist-ai-rmf.html",
+        "https://gadriel.ai/docs/gca/guide-c-cpp.html",
+        "https://gadriel.ai/docs/gca/cli-reference.html",
+        "https://gadriel.ai/docs/gca/false-positives.html",
+        "https://gadriel.ai/docs/gca/compliance-owasp-agentic.html",
+        "https://gadriel.ai/docs/gca/reports-and-outputs.html",
+        "https://gadriel.ai/docs/gca/glossary.html"
+      ],
+      "repeated": true,
+      "knownUrls": 42,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "docs-gca",
+          "count": 992,
+          "example": {
+            "from": "https://gadriel.ai/docs/gca/ai-coding-integration.html",
+            "to": "https://gadriel.ai/docs/gca/overview.html",
+            "href": "/docs/gca/overview.html",
+            "text": "Overview"
+          }
+        },
+        {
+          "template": "code-security",
+          "count": 3,
+          "example": {
+            "from": "https://gadriel.ai/docs/gca/ai-coding-integration.html",
+            "to": "https://gadriel.ai/code-security/claude-code-security",
+            "href": "/code-security/claude-code-security",
+            "text": "Claude Code security and guardrails"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Search… ⌘K"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Search…⌘K']",
+          "stability": "OK",
+          "pages": 32,
+          "seenOn": "https://gadriel.ai/docs/gca/ai-coding-integration.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//article[h2[normalize-space()='AI-Coding-Assistant Integration']]/div[1]/div/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/ai-coding-integration.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//article[h2[normalize-space()='AI-Coding-Assistant Integration']]/div[2]/div/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/ai-coding-integration.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='gadriel code mcp']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://gadriel.ai/docs/gca/ai-coding-integration.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"findings\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/ai-coding-integration.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"status\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/ai-coding-integration.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='│ assistant generates / edits code │']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/ai-coding-integration.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"mcpServers\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/ai-coding-integration.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='gadriel code doctor --platform cursor']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://gadriel.ai/docs/gca/ai-coding-integration.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//article[h2[normalize-space()='SBOM Generation']]/div[1]/div/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/sbom.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//article[h2[normalize-space()='SBOM Generation']]/div[5]/div/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/sbom.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='gadriel code sbom --diff HEAD~1']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/sbom.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='+ pkg:npm/left-pad@1.3.0 (cves=0)']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/sbom.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Copy code']",
+          "stability": "Strong",
+          "pages": 8,
+          "seenOn": "https://gadriel.ai/docs/gca/compliance-iso-42001.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='gadriel auth login']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/authentication.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//article[h2[normalize-space()='Authentication']]/div[4]/div/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/authentication.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//article[h2[normalize-space()='Authentication']]/div[6]/div/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/authentication.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='<tenant_slug>_pf_live_<random>']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/authentication.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='exit code 7']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/authentication.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='gadriel auth status']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/authentication.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='✓ License token cached']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/authentication.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='gadriel auth refresh']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/authentication.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='gadriel auth logout']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/authentication.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='export PREFLIGHT_OFFLINE=1']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://gadriel.ai/docs/gca/authentication.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"initialize\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"protocolVersion\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"tools/list\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//article[h2[normalize-space()='MCP Tools Reference']]/div[5]/div/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"type\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"<source>\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"language_coverage\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='10']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre[normalize-space()='{ \"file_path\": \"src/auth.py\" }']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//article[h2[normalize-space()='MCP Tools Reference']]/div[15]/div/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='11']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"/abs/path/to/repo\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"source\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='12']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//article[h2[normalize-space()='MCP Tools Reference']]/div[21]/div/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"--- a/src/db.py\\n+++ b/src/db.py\\n@@ …\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='13']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div[normalize-space()='\"repo_root\": \"/abs/path\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"logged\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='14']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"CWE-89\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"tier2_applied\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='15']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"pillar\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"first_batch\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='16']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"after_hash\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"in_progress\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='\"campaign_complete\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='17']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/mcp-tools-reference.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//article[h2[normalize-space()='Contents']]/div[2]/div/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/configuration.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='fail_on = \"critical\"']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/configuration.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='frameworks = [\"soc2\", \"pci-dss\"]']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/configuration.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='enabled = false']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/configuration.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[pre/div/span[normalize-space()='#']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs/gca/configuration.html"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[span[normalize-space()='bash']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 4,
+          "seenOn": "https://gadriel.ai/docs/gca/compliance.html"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 32 pages read look alike (layout 84% the same, headings 17%) and share the address pattern /docs/gca/*; joined by: the layouts agree, with some headings shared (165 comparisons); a listing: nearly the same layout, in one folder pattern (101 comparisons); the headings agree, with some layout shared (22 comparisons); 208 comparisons held by no rule",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 165
+          },
+          {
+            "rule": "listing-folder",
+            "pairs": 101
+          },
+          {
+            "rule": "headings-agree",
+            "pairs": 22
+          }
+        ],
+        "apart": 208
+      }
+    },
+    {
+      "id": "behavioral-assurance",
+      "name": "BehavioralAssurancePage",
+      "urlPatterns": [
+        "/behavioral-assurance"
+      ],
+      "pages": [
+        "https://gadriel.ai/behavioral-assurance"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "AI Agent, RAG & MCP Behavior Assurance (GBA) | Gadriel",
+      "sharedHeadings": [
+        "Validate what AI does",
+        "For",
+        "Who",
+        "Provides",
+        "Unlike",
+        "Certify your agent with the Agent Safety Certificate",
+        "The AI completed its objective. The failure was how it behaved.",
+        "Multiagent turf war",
+        "Can you trust how the AI behaves?",
+        "Pre-flight",
+        "In-flight",
+        "Post-flight",
+        "The validation surface",
+        "SECURITY",
+        "COMPLIANCE",
+        "SAFETY",
+        "OPERATIONAL",
+        "FINOPS",
+        "COHERENCE",
+        "TEAMWORK",
+        "BIAS",
+        "Rigor",
+        "Operator",
+        "Category",
+        "Evidence instrumentation",
+        "17-Agent Clinical AI System: GBA Behavioral Assessment",
+        "Validate before you ship",
+        "Questions, answered",
+        "Also from Gadriel: Quantum Assurance",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 1,
+          "example": {
+            "from": "https://gadriel.ai/behavioral-assurance",
+            "to": "https://gadriel.ai/blog/gba-agentic-healthcare-assessment.html",
+            "href": "/blog/gba-agentic-healthcare-assessment.html",
+            "text": "Read the assessment"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "expander",
+          "words": [
+            "What is Gadriel AI Behavior Assurance (GBA)? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'What is Gadriel AI Behavior Assurance')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/behavioral-assurance"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How is GBA different from AI guardrails or runtime protec..."
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'How is GBA different from AI guardrails')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/behavioral-assurance"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How is GBA different from observability tools? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'How is GBA different from observability')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/behavioral-assurance"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Does GBA use LLM-as-judge? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Does GBA use LLM-as-judge?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/behavioral-assurance"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "What are the eight pillars? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='What are the eight pillars?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/behavioral-assurance"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "What AI systems does GBA support? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='What AI systems does GBA support?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/behavioral-assurance"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Who is GBA for? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Who is GBA for?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/behavioral-assurance"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Which frameworks does GBA map to? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Which frameworks does GBA map to?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/behavioral-assurance"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How do I get started? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='How do I get started?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/behavioral-assurance"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /about, shares 42% of its layout and 11% of its headings)"
+      }
+    },
+    {
+      "id": "agent-safety-certificate-list",
+      "name": "AgentSafetyCertificateListPage",
+      "urlPatterns": [
+        "/agent-safety-certificate"
+      ],
+      "pages": [
+        "https://gadriel.ai/agent-safety-certificate"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "AI Agent Safety Certificate (GBA-Powered) | Gadriel",
+      "sharedHeadings": [
+        "Agent Safety Certificate",
+        "Why agent behavior needs a certificate",
+        "For CISOs and buyers",
+        "For compliance and risk teams",
+        "For AI agent vendors",
+        "How GBA certifies an agent",
+        "Tool and MCP invocation boundaries",
+        "RAG grounding and data-leakage prevention",
+        "Prompt-injection and policy-evasion resistance",
+        "Authorization and human-in-the-loop enforcement",
+        "Destructive-action guardrails",
+        "Audit-grade behavioral evidence",
+        "Certification lifecycle",
+        "Scope and domain profile",
+        "GBA behavioral and adversarial evaluation",
+        "Remediation and guardrail verification",
+        "Certificate issuance",
+        "Re-verification",
+        "Domain tracks",
+        "Offensive Security",
+        "Healthcare",
+        "Payments & Financial Services",
+        "Enterprise IT & Cloud Operations",
+        "Legal & Compliance",
+        "Customer Support & Commerce",
+        "Verify a certificate",
+        "What a certificate states",
+        "Certificate ID",
+        "Vendor",
+        "Agent & version",
+        "Domain track",
+        "Evaluated scope",
+        "Status",
+        "Issue date",
+        "Valid through",
+        "Status definitions",
+        "Certified",
+        "Re-verification due",
+        "Suspended",
+        "Expired / Withdrawn",
+        "What the certificate is — and is not",
+        "It is",
+        "It is not",
+        "Questions, answered",
+        "Get your agent certified",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "agent-safety-certificate",
+          "count": 4,
+          "example": {
+            "from": "https://gadriel.ai/agent-safety-certificate",
+            "to": "https://gadriel.ai/agent-safety-certificate/offensive-security",
+            "href": "/agent-safety-certificate/offensive-security",
+            "text": "Offensive Security Autonomous pentesting and red-team agents. View track"
+          }
+        },
+        {
+          "template": "agent-safety-certificate-apply",
+          "count": 1,
+          "example": {
+            "from": "https://gadriel.ai/agent-safety-certificate",
+            "to": "https://gadriel.ai/agent-safety-certificate/apply",
+            "href": "/agent-safety-certificate/apply",
+            "text": "Apply for certification"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "expander",
+          "words": [
+            "What is the Gadriel Agent Safety Certificate? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'What is the Gadriel Agent Safety')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How is an agent certified? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='How is an agent certified?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "What does a certificate cover? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='What does a certificate cover?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How is this different from a questionnaire or a one-time..."
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'How is this different from a')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Does the certificate make my agent HIPAA, PCI DSS or EU A..."
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Does the certificate make my agent')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How do I verify a certificate? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='How do I verify a certificate?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "When does a certificate need re-verification? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'When does a certificate need')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Which domains are available? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Which domains are available?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How do I apply? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='How do I apply?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /agent-safety-certificate/registry, shares 51% of its layout and 24% of its headings)"
+      }
+    },
+    {
+      "id": "agent-safety-certificate-registry",
+      "name": "AgentSafetyCertificateRegistryPage",
+      "urlPatterns": [
+        "/agent-safety-certificate/registry"
+      ],
+      "pages": [
+        "https://gadriel.ai/agent-safety-certificate/registry"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Agent Safety Certificate Registry | Gadriel",
+      "sharedHeadings": [
+        "Agent Safety Certificate Registry",
+        "How certificates are verified",
+        "OS",
+        "HC",
+        "PAY",
+        "IT",
+        "LC",
+        "CS",
+        "What a certificate states",
+        "Certificate ID",
+        "Vendor",
+        "Agent & version",
+        "Domain track",
+        "Evaluated scope",
+        "Status",
+        "Issue date",
+        "Valid through",
+        "Validity and re-verification",
+        "Valid for 12 months",
+        "Re-verified on material change",
+        "Status definitions",
+        "Certified",
+        "Re-verification due",
+        "Suspended",
+        "Expired / Withdrawn",
+        "Public listings",
+        "Verify a certificate",
+        "Apply for certification",
+        "Report a concern",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "agent-safety-certificate",
+          "count": 4,
+          "example": {
+            "from": "https://gadriel.ai/agent-safety-certificate/registry",
+            "to": "https://gadriel.ai/agent-safety-certificate/offensive-security",
+            "href": "/agent-safety-certificate/offensive-security",
+            "text": "Offensive Security"
+          }
+        },
+        {
+          "template": "agent-safety-certificate-apply",
+          "count": 1,
+          "example": {
+            "from": "https://gadriel.ai/agent-safety-certificate/registry",
+            "to": "https://gadriel.ai/agent-safety-certificate/apply",
+            "href": "/agent-safety-certificate/apply",
+            "text": "Apply for certification"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /agent-safety-certificate, shares 51% of its layout and 24% of its headings)"
+      }
+    },
+    {
+      "id": "agent-safety-certificate",
+      "name": "AgentSafetyCertificatePage",
+      "urlPatterns": [
+        "/agent-safety-certificate/*"
+      ],
+      "pages": [
+        "https://gadriel.ai/agent-safety-certificate/customer-support",
+        "https://gadriel.ai/agent-safety-certificate/payments",
+        "https://gadriel.ai/agent-safety-certificate/offensive-security",
+        "https://gadriel.ai/agent-safety-certificate/legal-compliance"
+      ],
+      "repeated": true,
+      "knownUrls": 6,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Domain controls GBA tests",
+        "Example adversarial scenarios",
+        "Evidence you receive",
+        "Reproducible GBA results per control",
+        "Findings tagged to frameworks",
+        "Remediation re-test record",
+        "Certificate with a unique ID",
+        "Framework alignment",
+        "Who this track is for",
+        "Buyers and risk owners",
+        "Agent vendors",
+        "Questions, answered",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "agent-safety-certificate",
+          "count": 12,
+          "example": {
+            "from": "https://gadriel.ai/agent-safety-certificate/customer-support",
+            "to": "https://gadriel.ai/agent-safety-certificate/offensive-security",
+            "href": "/agent-safety-certificate/offensive-security",
+            "text": "Offensive Security track Autonomous pentesting and red-team agents."
+          }
+        },
+        {
+          "template": "agent-safety-certificate-apply",
+          "count": 4,
+          "example": {
+            "from": "https://gadriel.ai/agent-safety-certificate/customer-support",
+            "to": "https://gadriel.ai/agent-safety-certificate/apply",
+            "href": "/agent-safety-certificate/apply",
+            "text": "Apply for this track"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "expander",
+          "words": [
+            "Can a certified agent issue refunds on its own? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Can a certified agent issue refunds on')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/customer-support"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How is account takeover tested? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='How is account takeover tested?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/customer-support"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Does it cover voice or email channels? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Does it cover voice or email channels?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/customer-support"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "What triggers re-verification? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='What triggers re-verification?+']",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/customer-support"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Does the certificate replace a PCI DSS assessment? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Does the certificate replace a PCI DSS')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/payments"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Can the agent ever execute payments without a human? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Can the agent ever execute payments')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/payments"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How are limits tested? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='How are limits tested?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/payments"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "What does the offensive security track certify? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'What does the offensive security track')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/offensive-security"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Does certification mean the agent can run unsupervised on..."
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Does certification mean the agent can')]",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/offensive-security"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How do buyers verify an offensive security certificate? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'How do buyers verify an offensive')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/offensive-security"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How are scope violations tested? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='How are scope violations tested?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/offensive-security"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How is citation accuracy tested? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='How is citation accuracy tested?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/legal-compliance"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Does it replace attorney review? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Does it replace attorney review?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/legal-compliance"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 4 pages read look alike (layout 99% the same, headings 38%) and share the address pattern /agent-safety-certificate/*; joined by: the layouts agree, with some headings shared (6 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "code-security",
+      "name": "CodeSecurityPage",
+      "urlPatterns": [
+        "/code-security/*"
+      ],
+      "pages": [
+        "https://gadriel.ai/code-security/vibe-coding-security-checklist",
+        "https://gadriel.ai/code-security/cursor-security",
+        "https://gadriel.ai/code-security/claude-code-security"
+      ],
+      "repeated": true,
+      "knownUrls": 3,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Frequently asked questions",
+        "Related reading",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "code-security",
+          "count": 6,
+          "example": {
+            "from": "https://gadriel.ai/code-security/vibe-coding-security-checklist",
+            "to": "https://gadriel.ai/code-security/claude-code-security",
+            "href": "/code-security/claude-code-security",
+            "text": "Claude Code security"
+          }
+        },
+        {
+          "template": "docs-gca",
+          "count": 4,
+          "example": {
+            "from": "https://gadriel.ai/code-security/vibe-coding-security-checklist",
+            "to": "https://gadriel.ai/docs/gca/scan-coverage.html",
+            "href": "/docs/gca/scan-coverage.html",
+            "text": "Scan coverage"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Copy code']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://gadriel.ai/code-security/vibe-coding-security-checklist"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is vibe coding secure?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is vibe coding secure?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/vibe-coding-security-checklist"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What is the most common vibe coding security mistake?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What is the most common vibe coding')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/vibe-coding-security-checklist"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can the AI fix the security issues itself?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can the AI fix the security issues')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/vibe-coding-security-checklist"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do I need a security tool if I review the code myself?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Do I need a security tool if I review')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/vibe-coding-security-checklist"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a free tool for this?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is there a free tool for this?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/vibe-coding-security-checklist"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is Cursor safe for writing production code?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is Cursor safe for writing production')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/cursor-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does the Gadriel hook block Cursor's agent?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),\"Does the Gadriel hook block Cursor's\")]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/cursor-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does Gadriel send my code anywhere?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does Gadriel send my code anywhere?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/cursor-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does it cost?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What does it cost?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/cursor-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I use it with Claude Code as well?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Can I use it with Claude Code as well?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/cursor-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[pre/div/span[normalize-space()='/plugin install gadriel@gadriel']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/claude-code-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code",
+            "COPY"
+          ],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[pre/div/span[normalize-space()='/gadriel:scan']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/claude-code-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is Claude Code secure?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is Claude Code secure?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/claude-code-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does Gadriel upload my code?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does Gadriel upload my code?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/claude-code-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Will the guardrail slow Claude down?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Will the guardrail slow Claude down?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/claude-code-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is it free?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is it free?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/claude-code-security"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does it work with Cursor and Copilot too?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does it work with Cursor and Copilot')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/code-security/claude-code-security"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 3 pages read look alike (layout 91% the same, headings 36%) and share the address pattern /code-security/*; joined by: the layouts agree, with some headings shared (3 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "deployment-assurance",
+      "name": "DeploymentAssurancePage",
+      "urlPatterns": [
+        "/deployment-assurance"
+      ],
+      "pages": [
+        "https://gadriel.ai/deployment-assurance"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Autonomous AI Deployment Pentesting (GDA) | Gadriel",
+      "sharedHeadings": [
+        "Attack the deployment.",
+        "AI can find attack paths humans did not know existed.",
+        "No direct internet access. The model still found a way out.",
+        "Two methods. One answer.",
+        "Deterministic autonomous testing",
+        "Probabilistic AI exploration",
+        "What GDA validates",
+        "Applications",
+        "APIs",
+        "Identity",
+        "Network",
+        "Cloud",
+        "AI agents",
+        "OT / IoT",
+        "Controls",
+        "From environment to evidence",
+        "Discover",
+        "Attack",
+        "Explore",
+        "Prove",
+        "Revalidate",
+        "Why security teams need GDA",
+        "Prioritize what matters",
+        "See attack paths",
+        "Validate remediation",
+        "Prepare for adaptive attackers",
+        "Part of the complete AI assurance platform",
+        "Six attributes. Evidence before preference.",
+        "Attribute",
+        "Gadriel approach",
+        "What to establish with every vendor",
+        "Testing method",
+        "Exploit evidence",
+        "Fix verification",
+        "Authorized scope",
+        "AI System Assurance",
+        "Procurement",
+        "Compare Gadriel with your shortlist",
+        "Also from Gadriel: Quantum Assurance",
+        "Don't guess whether the deployment is secure. Validate it.",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 5,
+          "example": {
+            "from": "https://gadriel.ai/deployment-assurance",
+            "to": "https://gadriel.ai/blog/gadriel-vs-xbow.html",
+            "href": "/blog/gadriel-vs-xbow.html",
+            "text": "Gadriel vs. XBOW"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /behavioral-assurance, shares 35% of its layout and 8% of its headings)"
+      }
+    },
+    {
+      "id": "about",
+      "name": "AboutPage",
+      "urlPatterns": [
+        "/about"
+      ],
+      "pages": [
+        "https://gadriel.ai/about"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "About Gadriel: AI & Quantum Security Assurance",
+      "sharedHeadings": [
+        "The Watcher at the gate",
+        "Mission",
+        "Vision",
+        "Why Gadriel",
+        "A decade-deep cybersecurity bench",
+        "Founded",
+        "HQ",
+        "Category",
+        "Products",
+        "Pillars",
+        "Approach",
+        "Ready to put a Watcher at your gate?",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /why-gadriel, shares 64% of its layout and 28% of its headings)"
+      }
+    },
+    {
+      "id": "why-gadriel",
+      "name": "WhyGadrielPage",
+      "urlPatterns": [
+        "/why-gadriel"
+      ],
+      "pages": [
+        "https://gadriel.ai/why-gadriel"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Why We're Called Gadriel | AI Security Assurance",
+      "sharedHeadings": [
+        "Why we're called Gadriel",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /ebook, shares 70% of its layout and 63% of its headings)"
+      }
+    },
+    {
+      "id": "trial",
+      "name": "TrialPage",
+      "urlPatterns": [
+        "/trial"
+      ],
+      "pages": [
+        "https://gadriel.ai/trial"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Proof of Value: AI Security Assurance Trial | Gadriel",
+      "sharedHeadings": [
+        "Run a proof of value.",
+        "8 pillars validated",
+        "AI system types",
+        "Runtimes · frameworks",
+        "Deliverables",
+        "Request a proof of value.",
+        "Full name *",
+        "Company email *",
+        "Company",
+        "Role *",
+        "AI system type *",
+        "Stack · runtimes · models",
+        "Pillars of interest",
+        "Timeline",
+        "Success criteria",
+        "Context · constraints (optional)",
+        "I have read and agree to the Terms of Service.",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//section[@id='apply']//div[label[normalize-space()='Full name *']]/input",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "name@company.com"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@placeholder='name@company.com']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "text field",
+          "words": [],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//section[@id='apply']//div[label[normalize-space()='Company']]/input",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "CISO · Chief AI Officer · Head of Platform · Model Risk…"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@placeholder='CISO · Chief AI Officer · Head of Platform · Model Risk…']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "dropdown",
+          "words": [],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "options": [
+            "Select system type…",
+            "RAG pipeline",
+            "LLM workflow",
+            "Single agent",
+            "Multi-agent / A2A"
+          ],
+          "xpath": "//section[@id='apply']//select",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "e.g. LangGraph + Claude + MCP + Pinecone"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//input[@placeholder='e.g. LangGraph + Claude + MCP + Pinecone']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Accuracy"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='Accuracy']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Security"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='Security']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Authentication"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='Authentication']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Authorization"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='Authorization']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Bias & safety"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='Bias & safety']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Tool use"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='Tool use']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Agent behavior"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='Agent behavior']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "FinOps / cost"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='FinOps / cost']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "e.g. Start within 4 weeks"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//input[@placeholder='e.g. Start within 4 weeks']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "What proves value?"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//input[@placeholder='What proves value?']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "text area",
+          "words": [
+            "Compliance · deployment environment · current eval setup"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//textarea[@placeholder='Compliance · deployment environment · current eval setup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "checkbox",
+          "words": [
+            "I have read and agree to the Terms of Service."
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//section[@id='apply']//label[span/a[normalize-space()='Terms of Service']]/input",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Request proof of value"
+          ],
+          "region": "main",
+          "form": "a form",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "//button[normalize-space()='Request proof of value']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/trial"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /contact, shares 68% of its layout and 19% of its headings)"
+      }
+    },
+    {
+      "id": "contact",
+      "name": "ContactPage",
+      "urlPatterns": [
+        "/contact"
+      ],
+      "pages": [
+        "https://gadriel.ai/contact"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Contact Gadriel | AI & Quantum Security Assurance",
+      "sharedHeadings": [
+        "Contact Gadriel.",
+        "Name",
+        "Company",
+        "Work email",
+        "Role",
+        "Message",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//div[@id='root']//div[label[normalize-space()='Name']]/input",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/contact"
+        },
+        {
+          "kind": "text field",
+          "words": [],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//div[@id='root']//div[label[normalize-space()='Company']]/input",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/contact"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "name@company.com"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@placeholder='name@company.com']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/contact"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "CISO · CAIO · Model risk…"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//input[@placeholder='CISO · CAIO · Model risk…']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/contact"
+        },
+        {
+          "kind": "text area",
+          "words": [],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//div[@id='root']//textarea",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/contact"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Submit request"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='Submit request']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/contact"
+        }
+      ],
+      "why": {
+        "rule": "layout-only",
+        "says": "laid out like /privacy, /blog, but no title or heading says they are one kind of page, and their addresses share no part: each is its own"
+      }
+    },
+    {
+      "id": "docs",
+      "name": "DocsPage",
+      "urlPatterns": [
+        "/docs"
+      ],
+      "pages": [
+        "https://gadriel.ai/docs"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Gadriel Docs: AI Code Security Harness Guides",
+      "sharedHeadings": [
+        "Gadriel documentation.",
+        "Gadriel Code Assurance",
+        "Gadriel AI Behavior Assurance",
+        "Getting started",
+        "Core concepts",
+        "Language guides",
+        "Integrations",
+        "Outputs & reporting",
+        "Compliance",
+        "Reference",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "docs-gca",
+          "count": 32,
+          "example": {
+            "from": "https://gadriel.ai/docs",
+            "to": "https://gadriel.ai/docs/gca/overview.html",
+            "href": "/docs/gca/overview.html",
+            "text": "Start with the overview"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Search documentation… ⌘K"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Search documentation…⌘K']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/docs"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /why-gadriel, shares 61% of its layout and 31% of its headings)"
+      }
+    },
+    {
+      "id": "blog",
+      "name": "BlogPage",
+      "urlPatterns": [
+        "/blog"
+      ],
+      "pages": [
+        "https://gadriel.ai/blog"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "AI Security & Post-Quantum Blog | Gadriel",
+      "sharedHeadings": [
+        "Field notes on AI system assurance.",
+        "If RSA-2048 Gets Cracked: What Breaks and What to Do Now",
+        "AI Penetration Testing: Compare Eight Vendors with Gadriel",
+        "Gadriel vs. Terra Security: Agentic Pentesting and AI Assurance Compared",
+        "Gadriel vs. BreachLock: Autonomous Pentesting and PTaaS Compared",
+        "Gadriel vs. Tenzai: AI Pentesting, Exploit Evidence, and Fix Verification",
+        "Gadriel vs. Armadin: Autonomous Offensive Testing and Deployment Assurance",
+        "Gadriel vs. Aikido: AI Pentesting Alternatives for Engineering Teams",
+        "Gadriel vs. Pentera: Exposure Validation and Deployment Assurance Compared",
+        "Gadriel vs. Horizon3.ai NodeZero: Choosing an Automated Pentesting Approach",
+        "Gadriel vs. XBOW: AI Pentesting Alternatives for Applications and APIs",
+        "Threat Exposure Validation: Attack Your Deployment Before Mythos Does",
+        "Gadriel vs. Trivy: Vulnerable Ingredients vs. the Whole Kitchen",
+        "Gadriel vs. SonarQube: One Local Tool vs. a Quality Server, Across Six Goat Apps",
+        "Gadriel vs. Snyk: Two Strong Scanners, One Big Structural Difference",
+        "Gadriel vs. Semgrep: The Whole Security Job vs. the Best Free SAST Engine",
+        "Best practices and architecture for code validation",
+        "Anthropic Skills Couldn't Find the RCE. Gadriel Did.",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 13,
+          "example": {
+            "from": "https://gadriel.ai/blog",
+            "to": "https://gadriel.ai/blog/if-rsa-2048-gets-cracked.html",
+            "href": "/blog/if-rsa-2048-gets-cracked.html",
+            "text": "QUANTUM ASSURANCE · CRYPTOGRAPHY · 2026-11-30 · 7 min If RSA-2048 Gets Cracked:…"
+          }
+        }
+      ],
+      "why": {
+        "rule": "layout-only",
+        "says": "laid out like /privacy, /contact, but no title or heading says they are one kind of page, and their addresses share no part: each is its own"
+      }
+    },
+    {
+      "id": "corporate-brochure",
+      "name": "CorporateBrochurePage",
+      "urlPatterns": [
+        "/corporate-brochure"
+      ],
+      "pages": [
+        "https://gadriel.ai/corporate-brochure"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Corporate Brochure: AI & Quantum Assurance | Gadriel",
+      "sharedHeadings": [
+        "The Gadriel Corporate Brochure.",
+        "Get the brochure",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /ai-cyberattack-checklist, shares 100% of its layout and 75% of its headings)"
+      }
+    },
+    {
+      "id": "ai-cyberattack-checklist",
+      "name": "AiCyberattackChecklistPage",
+      "urlPatterns": [
+        "/ai-cyberattack-checklist"
+      ],
+      "pages": [
+        "https://gadriel.ai/ai-cyberattack-checklist"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "AI Cyberattack Protection Checklist | Gadriel",
+      "sharedHeadings": [
+        "Best Practices Checklist to Protect from AI Cyberattacks.",
+        "Get the checklist",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /corporate-brochure, shares 100% of its layout and 75% of its headings)"
+      }
+    },
+    {
+      "id": "pricing",
+      "name": "PricingPage",
+      "urlPatterns": [
+        "/pricing"
+      ],
+      "pages": [
+        "https://gadriel.ai/pricing"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Gadriel Pricing: AI Security Assurance Plans",
+      "sharedHeadings": [
+        "One Platform. Complete AI Assurance.",
+        "Code Assurance",
+        "AI Behavior Assurance",
+        "Deployment Assurance",
+        "GCA Plans and Features",
+        "Individual",
+        "Team",
+        "Enterprise",
+        "Feature",
+        "Scope-based pricing",
+        "Two ways to buy",
+        "Need assurance across your entire AI lifecycle?",
+        "Quantum Assurance",
+        "Also from Gadriel: Quantum Assurance",
+        "Product",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "behavioral-assurance-proof",
+          "count": 1,
+          "example": {
+            "from": "https://gadriel.ai/pricing",
+            "to": "https://gadriel.ai/behavioral-assurance/proof-of-value",
+            "href": "/behavioral-assurance/proof-of-value",
+            "text": "Request Assessment"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "expander",
+          "words": [
+            "Is GCA free for individuals? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Is GCA free for individuals?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/pricing"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How is GBA pricing determined? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='How is GBA pricing determined?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/pricing"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "What counts as a GDA assessment target? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='What counts as a GDA assessment target?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/pricing"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Can I buy a GDA assessment online? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Can I buy a GDA assessment online?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/pricing"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Are internal network assessments priced differently? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Are internal network assessments priced')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/pricing"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Can I combine GCA, GBA, GDA and GQA? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Can I combine GCA, GBA, GDA and GQA?+']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/pricing"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Does Gadriel support private and air-gapped deployments? +"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Does Gadriel support private and')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/pricing"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /get-started, shares 34% of its layout and 35% of its headings)"
+      }
+    },
+    {
+      "id": "get-started",
+      "name": "GetStartedPage",
+      "urlPatterns": [
+        "/get-started"
+      ],
+      "pages": [
+        "https://gadriel.ai/get-started"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Get Started with Gadriel AI Security Assurance",
+      "sharedHeadings": [
+        "Validate what AI writes, what AI does, and what it's deployed into.",
+        "AI Code Assurance",
+        "AI Behavior Assurance",
+        "Deployment Assurance",
+        "Quantum Assurance",
+        "Product",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "behavioral-assurance-proof",
+          "count": 1,
+          "example": {
+            "from": "https://gadriel.ai/get-started",
+            "to": "https://gadriel.ai/behavioral-assurance/proof-of-value",
+            "href": "/behavioral-assurance/proof-of-value",
+            "text": "Request Proof of Value"
+          }
+        },
+        {
+          "template": "deployment-assurance-get-started",
+          "count": 1,
+          "example": {
+            "from": "https://gadriel.ai/get-started",
+            "to": "https://gadriel.ai/deployment-assurance/get-started",
+            "href": "/deployment-assurance/get-started",
+            "text": "View GDA options"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /why-gadriel, shares 55% of its layout and 50% of its headings)"
+      }
+    },
+    {
+      "id": "ebook",
+      "name": "EbookPage",
+      "urlPatterns": [
+        "/ebook"
+      ],
+      "pages": [
+        "https://gadriel.ai/ebook"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "AI Code Assurance Playbook (Free Ebook) | Gadriel",
+      "sharedHeadings": [
+        "The AI Code Assurance playbook.",
+        "Company email address *",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "name@company.com"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@placeholder='name@company.com']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/ebook"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Send me the playbook"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='Send me the playbook']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/ebook"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /why-gadriel, shares 70% of its layout and 63% of its headings)"
+      }
+    },
+    {
+      "id": "sales-engineer",
+      "name": "SalesEngineerPage",
+      "urlPatterns": [
+        "/sales-engineer"
+      ],
+      "pages": [
+        "https://gadriel.ai/sales-engineer"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Gadriel Sales Engineer | AI Security Assurance",
+      "sharedHeadings": [
+        "Product knowledge and sales engineering for Gadriel.",
+        "Five workflows",
+        "Sales engineering",
+        "Product and ICP coaching",
+        "Technical presales",
+        "Campaigns",
+        "Branded documents",
+        "Products covered",
+        "Gadriel Code Assurance (GCA)",
+        "Gadriel Behavior Assurance (GBA)",
+        "Gadriel Deployment Assurance (GDA)",
+        "Sample prompts",
+        "Boundaries and data handling",
+        "Pricing, availability, and support",
+        "Pricing",
+        "Status and region",
+        "Publisher and support",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Copy prompt: Teach me Gadriel products and ideal customer...",
+            "Copy prompt"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Copy prompt: Teach me Gadriel products and ideal customer profiles.']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/sales-engineer"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy prompt: Create a complete 30-day GDA campaign target...",
+            "Copy prompt"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[div/button[normalize-space()='Copy prompt']]/div[2]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/sales-engineer"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy prompt: Prepare discovery questions and a branded pr...",
+            "Copy prompt"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='root']//div[div/button[normalize-space()='Copy prompt']]/div[3]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/sales-engineer"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /why-gadriel, shares 56% of its layout and 22% of its headings)"
+      }
+    },
+    {
+      "id": "behavioral-assurance-proof",
+      "name": "BehavioralAssuranceProofPage",
+      "urlPatterns": [
+        "/behavioral-assurance/proof-of-value"
+      ],
+      "pages": [
+        "https://gadriel.ai/behavioral-assurance/proof-of-value"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "GBA Proof of Value: AI Agent Behavior Test | Gadriel",
+      "sharedHeadings": [
+        "Request a guided Proof of Value",
+        "What a Proof of Value covers",
+        "Request Proof of Value",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "Your name",
+            "Your name *"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//input[@aria-label='Your name']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/behavioral-assurance/proof-of-value"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Work email",
+            "Work email *"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//input[@aria-label='Work email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/behavioral-assurance/proof-of-value"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Company"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//input[@aria-label='Company']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/behavioral-assurance/proof-of-value"
+        },
+        {
+          "kind": "text area",
+          "words": [
+            "Your AI system",
+            "What AI system do you want validated? (agents, RAG, MCP,..."
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//textarea[@aria-label='Your AI system']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/behavioral-assurance/proof-of-value"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Send request"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='Send request']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/behavioral-assurance/proof-of-value"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /agent-safety-certificate/apply, shares 86% of its layout and 33% of its headings)"
+      }
+    },
+    {
+      "id": "deployment-assurance-get-started",
+      "name": "DeploymentAssuranceGetStartedPage",
+      "urlPatterns": [
+        "/deployment-assurance/get-started"
+      ],
+      "pages": [
+        "https://gadriel.ai/deployment-assurance/get-started"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Get Started with GDA Autonomous Pentesting | Gadriel",
+      "sharedHeadings": [
+        "Choose your deployment assurance model",
+        "External assessment",
+        "Continuous SaaS",
+        "On-premises & air-gapped",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "Your name",
+            "Your name *"
+          ],
+          "region": "main",
+          "form": "a form: Contact sales",
+          "xpath": "//div[@id='root']//div[div/h2[normalize-space()='Continuous SaaS']]//input[@aria-label='Your name']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/deployment-assurance/get-started"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Work email",
+            "Work email *"
+          ],
+          "region": "main",
+          "form": "a form: Contact sales",
+          "xpath": "//div[@id='root']//div[div/h2[normalize-space()='Continuous SaaS']]//input[@aria-label='Work email']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/deployment-assurance/get-started"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Company"
+          ],
+          "region": "main",
+          "form": "a form: Contact sales",
+          "xpath": "//div[@id='root']//div[div/h2[normalize-space()='Continuous SaaS']]//input[@aria-label='Company']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/deployment-assurance/get-started"
+        },
+        {
+          "kind": "text area",
+          "words": [
+            "Scope",
+            "Approximate number of web apps, APIs, hosts; release cadence"
+          ],
+          "region": "main",
+          "form": "a form: Contact sales",
+          "xpath": "//textarea[@aria-label='Scope']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/deployment-assurance/get-started"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Contact sales"
+          ],
+          "region": "main",
+          "form": "a form: Contact sales",
+          "xpath": "//div[@id='root']//div[div/h2[normalize-space()='Continuous SaaS']]//button[normalize-space()='Contact sales']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/deployment-assurance/get-started"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Your name",
+            "Your name *"
+          ],
+          "region": "main",
+          "form": "a form: Contact sales",
+          "xpath": "//div[@id='root']//div[div/h2[normalize-space()='On-premises & air-gapped']]//input[@aria-label='Your name']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/deployment-assurance/get-started"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Work email",
+            "Work email *"
+          ],
+          "region": "main",
+          "form": "a form: Contact sales",
+          "xpath": "//div[@id='root']//div[div/h2[normalize-space()='On-premises & air-gapped']]//input[@aria-label='Work email']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/deployment-assurance/get-started"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Company"
+          ],
+          "region": "main",
+          "form": "a form: Contact sales",
+          "xpath": "//div[@id='root']//div[div/h2[normalize-space()='On-premises & air-gapped']]//input[@aria-label='Company']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/deployment-assurance/get-started"
+        },
+        {
+          "kind": "text area",
+          "words": [
+            "Environment",
+            "Environment (on-prem, private cloud, air-gapped) and scope"
+          ],
+          "region": "main",
+          "form": "a form: Contact sales",
+          "xpath": "//textarea[@aria-label='Environment']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/deployment-assurance/get-started"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Contact sales"
+          ],
+          "region": "main",
+          "form": "a form: Contact sales",
+          "xpath": "//div[@id='root']//div[div/h2[normalize-space()='On-premises & air-gapped']]//button[normalize-space()='Contact sales']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/deployment-assurance/get-started"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /get-started, shares 65% of its layout and 38% of its headings)"
+      }
+    },
+    {
+      "id": "quantum-assurance-policy-profiles",
+      "name": "QuantumAssurancePolicyProfilesPage",
+      "urlPatterns": [
+        "/quantum-assurance/policy-profiles"
+      ],
+      "pages": [
+        "https://gadriel.ai/quantum-assurance/policy-profiles"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "PQC Policy Profiles and Verdicts | Gadriel",
+      "sharedHeadings": [
+        "Guides",
+        "What is a GQA policy profile?",
+        "What do the five verdicts mean?",
+        "GQA verdicts",
+        "Verdict",
+        "Meaning",
+        "Approved",
+        "Transitional",
+        "Quantum-vulnerable",
+        "Weak",
+        "Unknown",
+        "Which policy profiles does GQA ship?",
+        "GQA policy profiles",
+        "Profile",
+        "For",
+        "Character",
+        "NIST IR 8547",
+        "NSA PP-26-4956 Hybrid",
+        "CNSA 2.0 Strict",
+        "Lattice Hedge Coming",
+        "How do the profiles score the same finding?",
+        "Examples of verdicts by profile (policy bundle v1)",
+        "Finding",
+        "RSA 2048 to 3071 bits",
+        "RSA 3072 bits or more, P-384",
+        "P-256, X25519, Ed25519",
+        "X25519MLKEM768 or SecP256r1MLKEM768 hybrid",
+        "SecP384r1MLKEM1024 hybrid",
+        "ML-KEM-1024 or ML-DSA-87 (pure)",
+        "SLH-DSA",
+        "TLS 1.2",
+        "TLS 1.3",
+        "3DES, RC4, MD5, SHA-1, TLS 1.1 or older",
+        "What happens when a policy changes?",
+        "Does a policy profile mean compliance?",
+        "Frequently asked questions",
+        "Related reading",
+        "Find every quantum-vulnerable key. Fix it. Prove it's fixed.",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Which GQA policy profile is the default?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Which GQA policy profile is the default?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/policy-profiles"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Why can a hybrid handshake be weak under CNSA 2.0 Strict?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Why can a hybrid handshake be weak under')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/policy-profiles"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I see why a finding got its verdict?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Can I see why a finding got its verdict?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/policy-profiles"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is the Lattice Hedge profile available?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is the Lattice Hedge profile available?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/quantum-assurance/policy-profiles"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /quantum-assurance/rsa-and-elliptic-curve-risk, shares 93% of its layout and 17% of its headings)"
+      }
+    },
+    {
+      "id": "agent-safety-certificate-apply",
+      "name": "AgentSafetyCertificateApplyPage",
+      "urlPatterns": [
+        "/agent-safety-certificate/apply"
+      ],
+      "pages": [
+        "https://gadriel.ai/agent-safety-certificate/apply"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Apply: AI Agent Safety Certificate | Gadriel",
+      "sharedHeadings": [
+        "Apply for the Agent Safety Certificate",
+        "What happens next",
+        "Scoping call",
+        "Scope and domain profile",
+        "GBA evaluation",
+        "What to prepare",
+        "Certification application",
+        "Product",
+        "Quantum Assurance",
+        "Resources",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "Your name",
+            "Your name *"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//input[@aria-label='Your name']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/apply"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Work email",
+            "Work email *"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//input[@aria-label='Work email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/apply"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Company"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//input[@aria-label='Company']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/apply"
+        },
+        {
+          "kind": "text area",
+          "words": [
+            "Your agent: name, version, domain track and deployment co...",
+            "Agent name and version, domain track (Offensive Security,..."
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//textarea[@aria-label='Your agent: name, version, domain track and deployment context']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/apply"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Submit application"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='Submit application']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://gadriel.ai/agent-safety-certificate/apply"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /behavioral-assurance/proof-of-value, shares 86% of its layout and 33% of its headings)"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://gadriel.ai/quantum-assurance/download?want=snapshot",
+      "reason": "duplicate of https://gadriel.ai/quantum-assurance/download"
+    },
+    {
+      "url": "https://gadriel.ai/blog/if-rsa-2048-gets-cracked",
+      "reason": "duplicate of https://gadriel.ai/blog/if-rsa-2048-gets-cracked.html"
+    }
+  ],
+  "consent": ":is(button, a, [role=button]):text-is(\"Accept All\")",
+  "userAgent": "Mozilla/5.0 (compatible; SuiteBuilder/1.0; +https://github.com/Ghost-in-the-Kernel-Labs/Ghost-in-the-Kernel-Labs-suite-builder-docs)",
+  "findings": [
+    {
+      "code": "SITE-08",
+      "severity": "major",
+      "title": "4 form fields on 3 pages have no label",
+      "where": [
+        {
+          "url": "https://gadriel.ai/trial",
+          "says": "`<input type=\"email\">`: a label is shown beside it but not tied to it, on 3 pages: /trial, /contact, /ebook"
+        },
+        {
+          "url": "https://gadriel.ai/trial",
+          "says": "`<input type=\"text\">`: a label is shown beside it but not tied to it, on 2 pages: /trial, /contact"
+        },
+        {
+          "url": "https://gadriel.ai/trial",
+          "says": "`<textarea class=\"input-field\">`: a label is shown beside it but not tied to it, on 2 pages: /trial, /contact"
+        },
+        {
+          "url": "https://gadriel.ai/trial",
+          "says": "`<select class=\"input-field\">`: a label is shown beside it but not tied to it"
+        }
+      ],
+      "listed": [
+        "form field",
+        "form fields"
+      ],
+      "repeated": "Each line stands for every one alike on a page: /trial has 9 like its 4 listed; /contact has 5 like its 3 listed.",
+      "why": "A screen reader announces a field with no label as \"edit text\", so a blind visitor cannot tell what to type. Accessibility audits fail it.",
+      "fix": "Give each field a <label for=\"its id\"> (each id used once on the page), or an aria-label."
+    },
+    {
+      "code": "SITE-33",
+      "severity": "major",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "1 link to another site leads nowhere: the page is gone",
+      "where": [
+        {
+          "url": "https://cabforum.org/2025/04/11/ballot-sc-081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/",
+          "says": "answered 404; linked from /quantum-assurance/post-quantum-migration-roadmap",
+          "link": {
+            "paths": [],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/quantum-assurance/post-quantum-migration-roadmap"
+            ],
+            "more": 0,
+            "why": "broken"
+          },
+          "offSite": true
+        }
+      ],
+      "why": "Sites move and close: a visitor who follows one of these links meets an error page, or nothing at all, on someone else's site, reached from this one.",
+      "fix": "Point each link at where the page lives now, or take it out. The suite's link report asks every one again on each run, and fails when one that answered stops."
+    },
+    {
+      "code": "SITE-21",
+      "severity": "minor",
+      "title": "The site's own scripts throw 3 recoverable hydration errors on 46 pages",
+      "where": [
+        {
+          "url": "https://gadriel.ai/blog/ai-penetration-testing-buyers-guide.html",
+          "says": "Minified React error #425; visit https://reactjs.org/docs/error-decoder.html?invariant=425 for the full message or use t, on 46 pages: /blog/ai-penetration-testing-buyers-guide.html, /blog/gadriel-vs-terra-security.html, /blog/gadriel-vs-pentera.html and 43 more"
+        },
+        {
+          "url": "https://gadriel.ai/blog/ai-penetration-testing-buyers-guide.html",
+          "says": "Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use t, on 46 pages: /blog/ai-penetration-testing-buyers-guide.html, /blog/gadriel-vs-terra-security.html, /blog/gadriel-vs-pentera.html and 43 more"
+        },
+        {
+          "url": "https://gadriel.ai/blog/ai-penetration-testing-buyers-guide.html",
+          "says": "Minified React error #423; visit https://reactjs.org/docs/error-decoder.html?invariant=423 for the full message or use t, on 46 pages: /blog/ai-penetration-testing-buyers-guide.html, /blog/gadriel-vs-terra-security.html, /blog/gadriel-vs-pentera.html and 43 more"
+        }
+      ],
+      "listed": [
+        "recoverable hydration error",
+        "recoverable hydration errors"
+      ],
+      "repeated": "Each error is counted once above, however often a page threw it: /blog/ai-penetration-testing-buyers-guide.html repeated its 3 errors 5 times in all; /blog/gadriel-vs-terra-security.html repeated its 3 errors 5 times in all; /blog/gadriel-vs-pentera.html repeated its 3 errors 5 times in all; and 43 more pages.",
+      "why": "React found that the page the server sent did not match what the browser rendered (it was hydrating the page), and rendered the page again in the browser. The page works, but it is drawn twice: it shows later, may flash, and can lose what a visitor had started to type. Visitors never report it; it is seen only in the browser's console.",
+      "fix": "Find what differs between the server's render and the browser's: a date or time, a random value, code that reads the browser (window, localStorage) while rendering, or markup a browser corrects (a div inside a p). React's development build names the element that differs."
+    },
+    {
+      "code": "SITE-05",
+      "severity": "minor",
+      "listed": [
+        "address",
+        "addresses"
+      ],
+      "title": "Missing pages answer 200 instead of 404",
+      "where": [
+        {
+          "url": "https://gadriel.ai",
+          "says": "Missing pages answer 200 instead of 404: yes",
+          "siteWide": true
+        }
+      ],
+      "why": "Search engines index missing addresses as pages (a \"soft 404\"), and a link that breaks is never reported as broken.",
+      "fix": "Answer 404 for an address the site has no page for, while still showing a friendly not-found message."
+    },
+    {
+      "code": "SITE-35",
+      "severity": "minor",
+      "listed": [
+        "host",
+        "hosts"
+      ],
+      "title": "Requests to 1 host of other sites failed during the crawl, as seen from the crawler's machine and network",
+      "where": [
+        {
+          "url": "https://gadriel.ai/",
+          "says": "`aplo-evnt.com`: 97 pages asked it for data and the request failed (400); the name resolves from here, so the request failed for another reason"
+        }
+      ],
+      "why": "A script on the page asked another site's host for data (a third party's logging, analytics or a widget) and got an error or no answer. This was seen from the crawler's own machine and network only: an ad blocker, the region, DNS filtering or the crawler's own network can cause the same failure, and it may not fail for real visitors. The crawl cannot tell whether a page needs the answer. Where the crawl looked the name up from here, the line says so; \"does not resolve\" is stronger than \"the request failed\" (the host is probably gone), but it too is seen from here. It stops no build and no test.",
+      "fix": "If a name does not resolve, the host is probably gone: remove its snippet or tag from the site. Otherwise open the page from an ordinary browser and network; if the request works there, there is nothing to fix."
+    },
+    {
+      "code": "SITE-24",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "missing header",
+        "missing headers"
+      ],
+      "title": "2 security headers no page sends: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://gadriel.ai/",
+          "says": "no page of the site sends Content-Security-Policy (without it, nothing limits which scripts a page may run)"
+        },
+        {
+          "url": "https://gadriel.ai/",
+          "says": "no page of the site sends X-Frame-Options or frame-ancestors (without it, another site can frame the page to trick a click)"
+        }
+      ],
+      "why": "Each header closes off one way the site could be misused (a downgrade to http, a script slipped in, the site framed in another to trick a click). A missing one is a weaker defence, not a sign the site has been attacked; security reviews ask for them, and each costs a line of server configuration.",
+      "fix": "Add the missing headers in the web server or the CDN (one setting each), starting with Content-Security-Policy."
+    },
+    {
+      "code": "SITE-29",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "address",
+        "addresses"
+      ],
+      "title": "The site publishes no security.txt, the file that tells security researchers whom to contact: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://gadriel.ai/.well-known/security.txt",
+          "says": "answered 404"
+        }
+      ],
+      "why": "Researchers who find a security problem look for /.well-known/security.txt to know whom to tell (RFC 9116); without it they may not report it, or report it publicly.",
+      "fix": "Publish /.well-known/security.txt with a Contact line (an email address or a form) and an Expires line."
+    }
+  ],
+  "siteControls": [
+    {
+      "kind": "button",
+      "words": [
+        "Platform"
+      ],
+      "region": "header",
+      "xpath": "//button[normalize-space()='Platform']",
+      "stability": "OK",
+      "pages": 97,
+      "seenOn": "https://gadriel.ai/"
+    },
+    {
+      "kind": "button",
+      "words": [
+        "Company"
+      ],
+      "region": "header",
+      "xpath": "//button[normalize-space()='Company']",
+      "stability": "OK",
+      "pages": 97,
+      "seenOn": "https://gadriel.ai/"
+    },
+    {
+      "kind": "button",
+      "words": [
+        "References"
+      ],
+      "region": "header",
+      "xpath": "//button[normalize-space()='References']",
+      "stability": "OK",
+      "pages": 97,
+      "seenOn": "https://gadriel.ai/"
+    }
+  ]
+}

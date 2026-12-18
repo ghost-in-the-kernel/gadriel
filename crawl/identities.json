@@ -1,0 +1,422 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/terms",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "TermsPage",
+      "patterns": [
+        "/terms"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/quantum-assurance/download",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "QuantumAssuranceDownloadPage",
+      "patterns": [
+        "/quantum-assurance/download"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/privacy",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "PrivacyPage",
+      "patterns": [
+        "/privacy"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/quantum-assurance/*",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "QuantumAssurancePage",
+      "patterns": [
+        "/quantum-assurance/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/*",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "AGdaExternalPage",
+      "patterns": [
+        "/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/quantum-assurance",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "QuantumAssuranceListPage",
+      "patterns": [
+        "/quantum-assurance"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/code-security",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "CodeSecurityListPage",
+      "patterns": [
+        "/code-security"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/blog/*",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "BlogPostPage",
+      "patterns": [
+        "/blog/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/docs/gca/*",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "DocsGcaPage",
+      "patterns": [
+        "/docs/gca/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/behavioral-assurance",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "BehavioralAssurancePage",
+      "patterns": [
+        "/behavioral-assurance"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/agent-safety-certificate",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "AgentSafetyCertificateListPage",
+      "patterns": [
+        "/agent-safety-certificate"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/agent-safety-certificate/registry",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "AgentSafetyCertificateRegistryPage",
+      "patterns": [
+        "/agent-safety-certificate/registry"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/agent-safety-certificate/*",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "AgentSafetyCertificatePage",
+      "patterns": [
+        "/agent-safety-certificate/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/code-security/*",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "CodeSecurityPage",
+      "patterns": [
+        "/code-security/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/deployment-assurance",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "DeploymentAssurancePage",
+      "patterns": [
+        "/deployment-assurance"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/about",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "AboutPage",
+      "patterns": [
+        "/about"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/why-gadriel",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "WhyGadrielPage",
+      "patterns": [
+        "/why-gadriel"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/trial",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "TrialPage",
+      "patterns": [
+        "/trial"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/contact",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "ContactPage",
+      "patterns": [
+        "/contact"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/docs",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "DocsPage",
+      "patterns": [
+        "/docs"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/blog",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "BlogPage",
+      "patterns": [
+        "/blog"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/corporate-brochure",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "CorporateBrochurePage",
+      "patterns": [
+        "/corporate-brochure"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/ai-cyberattack-checklist",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "AiCyberattackChecklistPage",
+      "patterns": [
+        "/ai-cyberattack-checklist"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/pricing",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "PricingPage",
+      "patterns": [
+        "/pricing"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/get-started",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "GetStartedPage",
+      "patterns": [
+        "/get-started"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/ebook",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "EbookPage",
+      "patterns": [
+        "/ebook"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/sales-engineer",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "SalesEngineerPage",
+      "patterns": [
+        "/sales-engineer"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/behavioral-assurance/proof-of-value",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "BehavioralAssuranceProofPage",
+      "patterns": [
+        "/behavioral-assurance/proof-of-value"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/deployment-assurance/get-started",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "DeploymentAssuranceGetStartedPage",
+      "patterns": [
+        "/deployment-assurance/get-started"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/quantum-assurance/policy-profiles",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "QuantumAssurancePolicyProfilesPage",
+      "patterns": [
+        "/quantum-assurance/policy-profiles"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    },
+    {
+      "id": "type:/agent-safety-certificate/apply",
+      "kind": "page-type",
+      "introducedAt": "65e4e0ecfff2b57a92bb2a822329e1ce8d31e5f8390212c09e43068df27e6036",
+      "cls": "AgentSafetyCertificateApplyPage",
+      "patterns": [
+        "/agent-safety-certificate/apply"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b17ab4a36cbfbc12bbf80fae7f358fa0c08ff9554cfd83d3b932e76bf809af59"
+      }
+    }
+  ]
+}

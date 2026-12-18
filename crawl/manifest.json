@@ -1,0 +1,50 @@
+{
+  "tool": "suite-builder",
+  "version": "1.39.0",
+  "generator": {
+    "deterministic": true,
+    "models": "none"
+  },
+  "build": {
+    "commit": "1209d26a64e8545d916d41d8268d67e641891845",
+    "branch": "main"
+  },
+  "framework": "playwright",
+  "generatedAt": "2026-12-18T21:25:30.779Z",
+  "command": "suite-builder build https://gadriel.ai/ --fresh",
+  "templates": "crawl/gadriel.ai.templates.json",
+  "crawl": "crawl/gadriel.ai.crawl.json",
+  "crawlFileSaved": "2026-12-18T21:25:25.283Z",
+  "pages": {
+    "ship": "all",
+    "crawl": "b17ab4a36cbfbc12",
+    "signedIn": false,
+    "roles": []
+  },
+  "accounts": [
+    {
+      "role": "user",
+      "file": "secrets/user.login",
+      "environment": [
+        "SUITE_USER_USERNAME",
+        "SUITE_USER_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/user.login"
+    },
+    {
+      "role": "admin",
+      "file": "secrets/admin.login",
+      "environment": [
+        "SUITE_ADMIN_USERNAME",
+        "SUITE_ADMIN_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/admin.login"
+    }
+  ],
+  "classes": [
+    "audit"
+  ],
+  "flags": {},
+  "flagsBy": "1.39.0",
+  "flagsVersion": 1
+}
